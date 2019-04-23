@@ -23,9 +23,7 @@ delay (1000);                                    //delay for testing
 }
 ```
 
-# Motion Detection w/ old random response
-
-***Gracie : I still need to take out sections of code in this bit that we won't be using***
+# Updated Motion Detection w/ Updated Random Response
 
 ```
 // I2C device class (I2Cdev) demonstration Arduino sketch for MPU6050 class
@@ -76,34 +74,27 @@ THE SOFTWARE.
 MPU6050 accelgyro;
 //MPU6050 accelgyro(0x69); // <-- use for AD0 high
 
-
 int16_t ax, ay, az;
 int16_t gx, gy, gz;
 
-
-
-// uncomment "OUTPUT_READABLE_ACCELGYRO" if you want to see a tab-separated
-// list of the accel X/Y/Z and then gyro X/Y/Z values in decimal. Easy to read,
-// not so easy to parse, and slow(er) over UART.
-#define OUTPUT_READABLE_ACCELGYRO
-
-// uncomment "OUTPUT_BINARY_ACCELGYRO" to send all 6 axes of data as 16-bit
-// binary, one right after the other. This is very fast (as fast as possible
-// without compression or data loss), and easy to parse, but impossible to read
-// for a human.
-//#define OUTPUT_BINARY_ACCELGYRO
-
-char *ReplyArray[13] = {
-  "It is certain.", "It is decidedly so.", "Withough a doubt.", "Most likely.", "Outlook good.", 
-  "Yes.","Reply hazy, try again.", "Ask again later.", "Cannot predict now.", "Don't count on it.",
-  "My reply is no.", "Very doubtful", "Ask Dr. Dvorak"
+char *ReplyArray[12] = {
+  "Yes! For sure", "Nope. Never", "Maybe?", "Stop shaking me", "Would you ask a paper fortune teller that?", "Oh definitely not", "Abso-freaking-lutely", "I'm not sure, but I believe in you!", "You should have learned that in EE305", "Ask Dr. Dvorak", "Ask Toby-I mean Robbie", "6d 61 64 65 20 79 6f 75 20 6c 6f 6f 6b 20 68 61 68 61"
 };                      //the array of possible replies
+
 // const int ACC = A4 && A5;     //the accelerometer is connected to pin A4
 float thresholdx = -2600;  //threshold the sensor must surpass to activate reply
 
 
 #define LED_PIN 13
 bool blinkState = false;
+
+const int buttonPin = 1;      // button connected to pin 1
+const int displayScreen = 13; // display connected to pin 13
+
+int button;                   // the button is variable
+int oldButton = 0;            // the button's initial state is zero
+int state = 0;
+
 
 void setup() {
     // join I2C bus (I2Cdev library doesn't do this automatically)
@@ -112,6 +103,9 @@ void setup() {
     #elif I2CDEV_IMPLEMENTATION == I2CDEV_BUILTIN_FASTWIRE
         Fastwire::setup(400, true);
     #endif
+
+ pinMode(buttonPin, INPUT);
+ pinMode(displayScreen, OUTPUT);
 
     // initialize serial communication
     // (38400 chosen because it works as well at 8MHz as it does at 16MHz, but
@@ -127,35 +121,36 @@ void setup() {
     Serial.println(accelgyro.testConnection() ? "MPU6050 connection successful" : "MPU6050 connection failed");
 
 
-
-    // use the code below to change accel/gyro offset values
-    /*
-    Serial.println("Updating internal sensor offsets...");
-    // -76  -2359 1688  0 0 0
-    Serial.print(accelgyro.getXAccelOffset()); Serial.print("\t"); // -76
-    Serial.print(accelgyro.getYAccelOffset()); Serial.print("\t"); // -2359
-    Serial.print(accelgyro.getZAccelOffset()); Serial.print("\t"); // 1688
-    Serial.print(accelgyro.getXGyroOffset()); Serial.print("\t"); // 0
-    Serial.print(accelgyro.getYGyroOffset()); Serial.print("\t"); // 0
-    Serial.print(accelgyro.getZGyroOffset()); Serial.print("\t"); // 0
-    Serial.print("\n");
-    accelgyro.setXGyroOffset(220);
-    accelgyro.setYGyroOffset(76);
-    accelgyro.setZGyroOffset(-85);
-    Serial.print(accelgyro.getXAccelOffset()); Serial.print("\t"); // -76
-    Serial.print(accelgyro.getYAccelOffset()); Serial.print("\t"); // -2359
-    Serial.print(accelgyro.getZAccelOffset()); Serial.print("\t"); // 1688
-    Serial.print(accelgyro.getXGyroOffset()); Serial.print("\t"); // 0
-    Serial.print(accelgyro.getYGyroOffset()); Serial.print("\t"); // 0
-    Serial.print(accelgyro.getZGyroOffset()); Serial.print("\t"); // 0
-    Serial.print("\n");
-    */
-
     // configure Arduino LED pin for output
     pinMode(LED_PIN, OUTPUT);
 }
 
 void loop() {
+
+digitalRead(buttonPin);
+ if(button && !oldButton)      // same as if(button == high && oldbutton == low)
+ {                             // ^comment from forum I got the code from. think it means
+                                   // the button used to be inactive and is now active
+                                   // so the button was pushed
+   if(state == 0)              // if the state was "off"
+   {
+     digitalWrite (13, HIGH);  // sends voltage to the screen
+     state = 1;                // turns the state "on"
+   }
+   else                        // if the state was "on"
+   {
+     digitalWrite (13, LOW);   // sends no voltage to the screen
+     state = 0;                // turns the state "off"
+   }
+   oldButton = 1;              // changes button's state from 0 to 1. becomes the "old" state
+ }
+ else if(!button && oldButton) // same as if(button == low && oldbutton == high)
+ {                             // ^from forum. based on the if statement, think it means
+                                   // the button used to be active and is now inactive
+                                   // so the button was released
+   oldButton = 0;              // returns the button state to its initial state
+ }
+
     // read raw accel/gyro measurements from device
     accelgyro.getMotion6(&ax, &ay, &az, &gx, &gy, &gz);
 
@@ -174,7 +169,6 @@ if (ax > thresholdx){
   Serial.println (Reply);                        //printing "Reply" if sensor reads beyond threshold
 }
 delay (1000);                                    //delay for testing
-
 
     #ifdef OUTPUT_READABLE_ACCELGYRO
         // display tab-separated accel/gyro x/y/z values
@@ -199,6 +193,7 @@ delay (1000);                                    //delay for testing
     digitalWrite(LED_PIN, blinkState);
 }
 ```
+
 
 # Button On/Off
 
