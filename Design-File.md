@@ -53,6 +53,13 @@ To determine the threshold for the sensor, serial print the values for the accel
 
 ***Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do? It is clear what the system can do, cannot do, and where it works best.***
 
+Random Ideas to be expanded upon when it's together
+   * If only one dimension
+      * Could be better by accounting for all three dimensions
+   * If all three dimensions
+      * Sometimes would go off when not supposed to, like being picked up
+      * User may tilt device to see the screen better and device may go off at this motion
+
 
 # Testing Results
 
