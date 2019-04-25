@@ -1,11 +1,14 @@
-# Magic 8- Box
+# Magic 8 - Box
 
 ## By: Abby Olaleye, Gracie Miller, and Rachel Rohrer
 # Summary
 
 ***Is the summary of appropriate length? Does it describe the project and results? Clearly and concisely describes the project and results.***
 
-We created a gadget similar to that of a Magic-8 ball. Our project is an electric Magic-8 Box. The box provides a message to a question after being shook on a display screen. Before the LED screen will display a message, the battery pack first needs to be attached and the button needs to be pushed in order for the screen to turn on. 
+The result of this project is a gadget similar to that of a Magic-8 ball. Our project is a battery powered Magic-* box that runs on an Arduino. The Magic-8 box works similarly to a Magic-8 ball. It provides a message to a question after being shook on a display screen. Before the LED screen will display a message, the battery pack first needs to be attached and the button needs to be pushed in order for the screen to turn on.
+
+** Note - need to add more, should be > 125 words **
+
 # Materials
 * Arduino Board
 * Breadboard
@@ -13,7 +16,7 @@ We created a gadget similar to that of a Magic-8 ball. Our project is an electri
 * Battery pack including 4 AA batteries
 * Diymore 6DOF MPU 6050 accelerometer
 * Push button 
-* LED display screen
+* Adafruit 1.44" Color TFT LCD Display with MicroSD Card breakout - ST7735R
 * 3-D printer and compatible design software
 
 # Assembly Procedures/ Design Description 
