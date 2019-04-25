@@ -23,12 +23,16 @@ The result of this project is a gadget similar to that of a Magic-8 ball. Our pr
 
 ***Could technician build your design based on this documentation? Engineering drawings, code, and assembly instructions are complete and correct.***
 
-Use a 3-D printer to print a box that will contain all of the components of this project. Pictures of the design of the box can be seen below
+Using a design software (e.g Autodesk Inventor or Fusion) design a 3-D model of the box. The box can be printed at once without the top (which should be detachable) or in parts. Printing in parts is suggested because in a case of failure re-printing one part is smarter than re-printing the whole box. 
+
+Using a 3-D printer print the box that is intended to act as a visually appealing case to hold  all of the components of this project. Pictures of the design of the box can be seen below
 
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Assembly%20of%20Magic%20Box%20parts.JPG)
-###### Image 1: Assembly of all the parts to make the Magic Box. 
+##### Image 1: Assembly of all the parts to make the Magic Box. 
 
-After the box has been printed, glue each of the pieces together. Then set the display screen and the button their the frames and secure them. 
+
+
+After the box has been printed, carefully glue the individual pieces together. Then set the display screen and the button their the frames and secure them. 
 
 Connect the accelerometer to the breadboard. Connect the pin labeled INT on the accelerometer to the A2 pin. Then run a wire from pin SDA to A4 on the Arduino. Next connect a pin labeled SCL on the accelerometer to A5 on Arduino. Then connect the accelerometer to the power rail?, and the GND pin the the ground rail? A schematic of this set up can be seen below.
 [Here's the schematic](https://maker.pro/arduino/tutorial/how-to-interface-arduino-and-the-mpu-6050-sensor)
