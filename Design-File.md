@@ -26,7 +26,7 @@ The result of this project is a gadget similar to that of a Magic-8 ball. Our pr
 Use a 3-D printer to print a box that will contain all of the components of this project. Pictures of the design of the box can be seen below
 
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Assembly%20of%20Magic%20Box%20parts.JPG)
-####### Image 1: Assembly of all the parts to make the Magic Box. 
+###### Image 1: Assembly of all the parts to make the Magic Box. 
 
 After the box has been printed, glue each of the pieces together. Then set the display screen and the button their the frames and secure them. 
 
