@@ -19,9 +19,7 @@ The result of this project is a gadget similar to that of a Magic-8 ball. Our pr
 * Push button 
 * 3-D printer and compatible design software
 
-# Assembly Procedures/ Design Description 
-
-***Could technician build your design based on this documentation? Engineering drawings, code, and assembly instructions are complete and correct.***
+# Assembly Procedures
 
 Using a design software (e.g Autodesk Inventor or Fusion) design a 3-D model of the box. The box can be printed at once without the top (which should be detachable) or in parts. Printing in parts is suggested because in a case of failure re-printing one part is smarter than re-printing the whole box. 
 
@@ -29,7 +27,6 @@ Using a 3-D printer print the box that is intended to act as a visually appealin
 
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Assembly%20of%20Magic%20Box%20parts.JPG)
 ##### Image 1: Assembly of all the parts to make the Magic Box. 
-
 
 
 After the box has been printed, carefully glue the individual pieces together. Then set the display screen and the button their the frames and secure them. 
@@ -47,19 +44,21 @@ Use the follow code:
 
 ***insert code here when it's finalized*** 
 
-# Test Description
+# Test Equipment
+* Arduino board
+* Diymore 6DOF MPU 6050 accelerometer
+* Breadbaord
 
-***Could another test engineer replicate your tests? All test equipment specified (model numbers) and procedures fully described.***
+# Test Procedures
 
-To determine the threshold for the sensor, serial print the values for the acceleration of the accelerometer and observe the values displayed while the accelerometer is sitting flat on the table. Then set limit for the threshold. Next, practice shaking the accelerometer to make sure that a message is displayed after shaking it to make sure the threshold is set at an appropriate value. The threshold may need to be adjusted. 
+To determine the threshold for the sensor, use the ```accelgyro.getMotion6``` Arduino function and serial print the values of ax, ay, az, and the magnitude while the the accelerometer is laying flat on the table. Observe the values and determine the value that makes the magnitude of the acceleration vector =1 and then multiple by 2. This will be the threshold for the accelerometer. 
+ Then practice shaking the accelerometer to make sure that a message is displayed after shaking it to ensure the threshold is set at an appropriate value. The threshold may need to be adjusted slightly by changing the value that makes the magnitude=1. 
 
-# Discussion Decision Discussion
+# Test Results
 
-***Could competent engineer build on top of your design with modifications to provide different capabilities? Design decisions are described completely. This is an excellent reference design for this type of system.***
+For this particular project, the threshold value was found to be = 90*2 = 180. 
 
-# Test Results Discussion
-
-***Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do? It is clear what the system can do, cannot do, and where it works best.***
+# Discussion
 
 Random Ideas to be expanded upon when it's together
    * If only one dimension
@@ -68,8 +67,4 @@ Random Ideas to be expanded upon when it's together
       * Sometimes would go off when not supposed to, like being picked up
       * User may tilt device to see the screen better and device may go off at this motion
 
-
-# Testing Results
-
-***Were the test results described correctly? Were the proper tests performed to measure system capabilities? Proper tests were conducted and results clearly documented.***
 
