@@ -8,6 +8,7 @@
 The goal of this project was to build a Magic-8 Ball. The features it was supposed to have were to be controlled by an Arduino, detect when a user was shaking it, clearly display a random response when shaken, have a switch to turn the device on, and be protected by a visually pleasing outer case. Difficulties were mainly in merging various parts of code, as it was written in sections and combined later. The result is a gadget similar to that of a Magic-8 ball. Our project is a battery powered Magic-8 *Box* that runs on an Arduino. The Magic-8 box works similarly to a Magic-8 ball. It provides a message on an LED screen rather than on a die after being shook. Before the LED screen will display a message, the battery pack first needs to be attached to provide power to the device and the button needs to be pushed in order to turn the screen on.
 
 ***should be > 125 words***
+
 ***is 160 right now***
 
 # Materials
