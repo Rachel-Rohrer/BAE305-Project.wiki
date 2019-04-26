@@ -53,7 +53,7 @@ As the button is connected to the circuit via wires and not directly inserted on
 
 ### The Code
 
-Download libraries ***I don't know what the libraries are called***
+Download libraries Arduino GFX Library and Arduino ST7735.
 Upload the following code onto the Arduino:
 
 ***insert code here when it's finalized***
