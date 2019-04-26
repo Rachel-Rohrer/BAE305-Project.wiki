@@ -23,15 +23,18 @@ The goal of this project was to build a Magic-8 Ball. The features it was suppos
 
 # Assembly Procedures
 
+### The Case
+
 Using a design software (e.g Autodesk Inventor or Fusion) design a 3-D model of the box. The box can be printed at once without the top (which should be detachable) or in parts. Printing in parts is suggested as  re-printing one part is easier than re-printing the whole box should a print fail. 
 
 Using a 3-D printer, print the box. It will act as a visually appealing case to hold and protect all of the components of this project. Pictures of the design of the box can be seen below
 
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Assembly%20of%20Magic%20Box%20parts.JPG)
-##### Image 1: Assembly of all the parts to make the Magic Box. 
+##### *Image 1: Assembly of all the parts to make the Magic Box.*
 
+After the box has been printed, carefully glue the base and side pieces together.
 
-After the box has been printed, carefully glue the base and side pieces together. Then set the display screen and the button in their the frames and secure them. They can be secured with tape or glue. 
+### The Accelerometer
 
 Connect the accelerometer to the breadboard. Connect the pin labeled INT on the accelerometer to the A2 pin. Then run a wire from pin SDA to A4 on the Arduino. Next connect a pin labeled SCL on the accelerometer to A5 on Arduino. Then connect the accelerometer to the power rail?, and the GND pin the the ground rail?
 
@@ -40,17 +43,24 @@ Connect the accelerometer to the breadboard. Connect the pin labeled INT on the 
 A schematic of this set up can be seen below.
 [Here's the schematic](https://maker.pro/arduino/tutorial/how-to-interface-arduino-and-the-mpu-6050-sensor)
 
+### The Display Screen & Button
+
 Then attach the display screen and button as seen in the schematic below.
 
 ***insert schematic of display screen and button and add any info that you find pertinent to the assembly of the display screen and/or button***
 
 As the button is connected to the circuit via wires and not directly inserted onto the breadboard, it's recommended that tape or some other tool be used to secure the button to the wires.
 
+### The Code
+
+Download libraries ***I don't know what the libraries are called***
 Upload the following code onto the Arduino:
 
 ***insert code here when it's finalized***
 
-Next attach the breadboard to the inside of the box. This can be done with the adhesive back that comes with the breadboard. Remove the wax paper that protects the adhesive and place the board on the inside of one of the side walls. Then insert the battery pack into its pocket on the back wall and the Arduino onto the base plate. 
+### Build
+
+Set the display screen and the button in their the frames and secure them. They can be secured with tape or glue. Next attach the breadboard to the inside of the box. This can be done with the adhesive back that comes with the breadboard. Remove the wax paper that protects the adhesive and place the board on the inside of one of the side walls. Then insert the battery pack into its pocket on the back wall and the Arduino onto the base plate. 
 
 # Test Equipment
 * Arduino board
