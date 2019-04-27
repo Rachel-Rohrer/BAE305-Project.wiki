@@ -38,9 +38,7 @@ Connecting the accelerometer to the breadboard involves several pins. First, con
 
 ### The Display Screen
 
-Attach the display screen as seen in the schematic below.
-
-***insert schematic of display screen. add any info that you find pertinent to the assembly of the display screen***
+![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Display%20Screen%20Wiring.jpg)
 
 ### The Button
 
