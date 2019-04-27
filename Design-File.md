@@ -24,7 +24,7 @@ Using a design software (e.g Autodesk Inventor or Fusion) design a 3-D model of 
 Using a 3-D printer, print the box. It will act as a visually appealing case to hold and protect all of the components of this project. Pictures of the design of the box can be seen below
 
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Assembly%20of%20Magic%20Box%20parts.JPG)
-##### *Image 1: Assembly of all the parts to make the Magic Box.*
+##### Image 1: Assembly of all the parts to make the Magic Box.
 
 After the box has been printed, carefully glue the base and side pieces together.
 
@@ -33,8 +33,8 @@ After the box has been printed, carefully glue the base and side pieces together
 Connecting the accelerometer to the breadboard involves several pins. First, connect the pin labeled INT on the accelerometer to the A2 pin. Then run a wire from pin SDA to A4 on the Arduino. Next connect a pin labeled SCL on the accelerometer to A5 on Arduino. Finally, connect the accelerometer pin labeled VCC to the power rail of the breadboard and the pin labeled GND the the ground rail.
 
 ![](https://github.com/Rachel-Rohrer/BAE305-Project/blob/master/Accelerometer%20schem.png)
-##### *Image 2: Schematic of the accelerometer.*
-##### *Source: Sanjeev, A. (2018, March 21). A review of basic IMU sensors that work with Arduino, and how to interface Arduino with the best sensor available. Retrieved from: https://maker.pro/arduino/tutorial/how-to-interface-arduino-and-the-mpu-6050-sensor.*
+*Image 2: Schematic of the accelerometer.*
+##### Source: Sanjeev, A. (2018, March 21). A review of basic IMU sensors that work with Arduino, and how to interface Arduino with the best sensor available. Retrieved from: https://maker.pro/arduino/tutorial/how-to-interface-arduino-and-the-mpu-6050-sensor.
 
 ### The Display Screen
 
