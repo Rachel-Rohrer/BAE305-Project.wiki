@@ -30,7 +30,7 @@ Using a 3-D printer, print the box. It will act as a visually appealing case to 
 *Image 2: Side of the case designed to hold the display screen.*
 
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Battery%20pack%20side%20for%20case.JPG)
-*Image 3: Side of the case designed to hold the battery pack, to ensure the batteries can be replaced if needed
+*Image 3: Side of the case designed to hold the battery pack, to ensure the batteries can be replaced if needed.*
 
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Bottom%20side%20for%20case.JPG)
 *Image 4: Bottom of the case designed to easily fit the Arduino.*
