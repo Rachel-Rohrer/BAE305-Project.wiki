@@ -268,7 +268,9 @@ After testing the accelerometer, building the box, and assembling all of the com
 
 The design being a box rather than a ball is efficient in both storage and manufacturing. A box is much easier to construct than a ball and the components fit inside nicely as all the components are roughly rectangular shaped. The easier manufacturing saves time and money and would allow the boxes to be produced at a faster rate. If the boxes were to be mass produced, they would pack much better than balls would during shipping. This would make them less expensive to transport as less space is being wasted.
 
-Some of the boxes limitations are **nothing it's perfect**
+A limitation of the box is that it's very difficult to get to the components after they are assembled and placed inside. The box is big enough for everything to fit, but the many wires cramp the space and it's hard to see through them. Also, as some of the components are attached with adhesives to the inside, it's difficult to access the components after assembly. This makes troubleshooting a chore. Also, as the device's batteries must be replaced every so often. Removing the battery pack is made easier by the pocket in the back wall that the battery pack rests in, but it's made difficult by the mass of wires. Care must be taken not to unplug any wires when changing batteries.
+
+Another limitation of the box is that the display screen wraps text to the next line without regard to maintaining whole words. So, a response will display, but sometimes the words are cut off and continued on the next line. While it is still possible to understand what the box is saying, it makes the device slightly less user friendly as extra steps must be taken to read the response.
 
 One way that the design could be improved upon is by making the box bigger. There is little free space available once all of the components are inside. If the box were slightly larger, the components would fit even easier and be more easily accessible in the case that a part need to be replaced.
 
