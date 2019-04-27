@@ -47,7 +47,7 @@ attach the display screen as seen in the schematic below.
 As the button has to be on the outside of the case, it must be attached to the rest of the device via wires instead of being directly inserted onto the breadboard. It's recommended that tape or some other tool be used to secure the button to the wires.
 Using a wire with both a female and male end, connect one pin on the button to pin1 on the Arduino. Connect the other pin to the ground rail on the breadboard.
 
-Code used for the button to control the display screen was found
+##### Source:User/Osgeld. (2012, July 15). Arduino Forum. Topic: Push Button as On/Off Switch
 
 ### The Code
 
@@ -260,7 +260,7 @@ To determine the threshold for the sensor, use the ```accelgyro.getMotion6``` Ar
 
 # Test Results
 
-For this particular project, the threshold value was found to be = 90*2 = 180. 
+After experimentation, we found that the threshold value for this project is = 90*2 = 180. 
 
 # Discussion
 
