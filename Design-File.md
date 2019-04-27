@@ -3,13 +3,7 @@
 ## By: Abby Olaleye, Gracie Miller, and Rachel Rohrer
 # Summary
 
-***Is the summary of appropriate length? Does it describe the project and results? Clearly and concisely describes the project and results.***
-
 The goal of this project was to build a Magic-8 Ball. The features it was supposed to have were to be controlled by an Arduino, detect when a user was shaking it, clearly display a random response when shaken, have a switch to turn the device on, and be protected by a visually pleasing outer case. Difficulties were mainly in merging various parts of code, as it was written in sections and combined later. The result is a gadget similar to that of a Magic-8 ball. Our project is a battery powered Magic-8 *Box* that runs on an Arduino. The Magic-8 box works similarly to a Magic-8 ball. It provides a message on an LED screen rather than on a die after being shook. Before the LED screen will display a message, the battery pack first needs to be attached to provide power to the device and the button needs to be pushed in order to turn the screen on.
-
-***should be > 125 words***
-
-***is 160 right now***
 
 # Materials
 * Arduino Board
@@ -36,21 +30,24 @@ After the box has been printed, carefully glue the base and side pieces together
 
 ### The Accelerometer
 
-Connect the accelerometer to the breadboard. Connect the pin labeled INT on the accelerometer to the A2 pin. Then run a wire from pin SDA to A4 on the Arduino. Next connect a pin labeled SCL on the accelerometer to A5 on Arduino. Then connect the accelerometer to the power rail?, and the GND pin the the ground rail?
-
-***Should we make a chart to describe where all the wires go? Like the one we had for the lab we built the car***
+Connecting the accelerometer to the breadboard involves several pins. First, connect the pin labeled INT on the accelerometer to the A2 pin. Then run a wire from pin SDA to A4 on the Arduino. Next connect a pin labeled SCL on the accelerometer to A5 on Arduino. Finally, connect the accelerometer pin labeled VCC to the power rail of the breadboard and the pin labeled GND the the ground rail.
 
 ![](https://github.com/Rachel-Rohrer/BAE305-Project/blob/master/Accelerometer%20schem.png)
 ##### *Image 2: Schematic of the accelerometer.*
 ##### *Source: Sanjeev, A. (2018, March 21). A review of basic IMU sensors that work with Arduino, and how to interface Arduino with the best sensor available. Retrieved from: https://maker.pro/arduino/tutorial/how-to-interface-arduino-and-the-mpu-6050-sensor.*
 
-### The Display Screen & Button
+### The Display Screen
+
+attach the display screen as seen in the schematic below.
+
+***insert schematic of display screen. add any info that you find pertinent to the assembly of the display screen***
+
+### The Button
 
 As the button has to be on the outside of the case, it must be attached to the rest of the device via wires instead of being directly inserted onto the breadboard. It's recommended that tape or some other tool be used to secure the button to the wires.
 Using a wire with both a female and male end, connect one pin on the button to pin1 on the Arduino. Connect the other pin to the ground rail on the breadboard.
-attach the display screen as seen in the schematic below.
 
-***insert schematic of display screen and button and add any info that you find pertinent to the assembly of the display screen and/or button***
+Code used for the button to control the display screen was found
 
 ### The Code
 
