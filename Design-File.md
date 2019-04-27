@@ -21,10 +21,19 @@ The goal of this project was to build a Magic-8 Ball. The features it was suppos
 
 Using a design software (e.g Autodesk Inventor or Fusion) design a 3-D model of the box. The box can be printed at once without the top (which should be detachable) or in parts. Printing in parts is suggested as  re-printing one part is easier than re-printing the whole box should a print fail. 
 
-Using a 3-D printer, print the box. It will act as a visually appealing case to hold and protect all of the components of this project. Pictures of the design of the box can be seen below
+Using a 3-D printer, print the box. It will act as a visually appealing case to hold and protect all of the components of this project. Pictures of the design of the box can be seen below. 
 
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Assembly%20of%20Magic%20Box%20parts.JPG)
 *Image 1: Assembly of all the parts to make the Magic Box.*
+
+![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Display%20Screen%20side%20for%20case.JPG)
+*Image 2: Side of the case designed to hold the display screen
+
+![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Battery%20pack%20side%20for%20case.JPG)
+*Image 3: Side of the case designed to hold the battery pack, to ensure the batteries can be replaced if needed
+
+![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Bottom%20side%20for%20case.JPG)
+*Image 4: Bottom of the case designed to easily fit the Arduino
 
 After the box has been printed, carefully glue the base and side pieces together.
 
