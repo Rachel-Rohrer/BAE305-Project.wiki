@@ -27,13 +27,13 @@ Using a 3-D printer, print the box. It will act as a visually appealing case to 
 *Image 1: Assembly of all the parts to make the Magic Box.*
 
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Display%20Screen%20side%20for%20case.JPG)
-*Image 2: Side of the case designed to hold the display screen
+*Image 2: Side of the case designed to hold the display screen.*
 
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Battery%20pack%20side%20for%20case.JPG)
 *Image 3: Side of the case designed to hold the battery pack, to ensure the batteries can be replaced if needed
 
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Bottom%20side%20for%20case.JPG)
-*Image 4: Bottom of the case designed to easily fit the Arduino
+*Image 4: Bottom of the case designed to easily fit the Arduino.*
 
 After the box has been printed, carefully glue the base and side pieces together.
 
