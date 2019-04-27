@@ -47,7 +47,16 @@ Connecting the accelerometer to the breadboard involves several pins. First, con
 
 ### The Display Screen
 
+Connect 3.3V Vin to the Arduino, and GND to Ardunio GND. Connect the following pins accordingly:
+* D/C connects to the SPI data/command select pin (Digital 8)
+* RST connects to the TFT reset pin (Digital 9)
+* CS connects to the SPI Chip Select pin (Digital 10)
+* MOSI connects to SPI MOSI (Digital 11)
+* CLK connects to SPI clock (Digital 13)
+
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Display%20Screen%20Wiring.jpg)
+
+Afterwards, install three Arduino libraries needed to run the code: Adafruit_GFX, Adafruit_ZeroDMA and Adafruit_ST7735 libraries. Use example "graphictest" under Adafruit_ST7735 and edit to fit code need.
 
 ### The Button
 
