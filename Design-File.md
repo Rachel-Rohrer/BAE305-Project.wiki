@@ -3,7 +3,7 @@
 ## By: Abby Olaleye, Gracie Miller, and Rachel Rohrer
 # Summary
 
-The goal of this project was to build a Magic-8 Ball. The features it was supposed to have were to be controlled by an Arduino, detect when a user was shaking it, clearly display a random response when shaken, have a switch to turn the device on, and be protected by a visually pleasing outer case. Difficulties were mainly in merging various parts of code, as it was written in sections and combined later. The result is a gadget similar to that of a Magic-8 ball. Our project is a battery powered Magic-8 *Box* that runs on an Arduino. The Magic-8 box works similarly to a Magic-8 ball. It provides a message on an LED screen rather than on a die after being shook. Before the LED screen will display a message, the battery pack first needs to be attached to provide power to the device and the button needs to be pushed in order to turn the screen on.
+The goal of this project was to build a Magic-8 Ball. The features it was supposed to have were to be controlled by an Arduino, detect when a user was shaking it, clearly display a random response when shaken, have a switch to turn the device on, and be protected by a visually pleasing outer case. Difficulties were mainly in merging various parts of code, as it was written in sections and combined later. The result is a gadget similar to that of a Magic-8 ball. Our project is a battery powered Magic-8 Box that runs on an Arduino. The Magic-8 box works similarly to a Magic-8 ball. It provides a message on an LED screen rather than on a die after being shook. Before the LED screen will display a message, the battery pack first needs to be attached to provide power to the device and the button needs to be pushed in order to turn the screen on.
 
 # Materials
 * Arduino Board
@@ -24,7 +24,7 @@ Using a design software (e.g Autodesk Inventor or Fusion) design a 3-D model of 
 Using a 3-D printer, print the box. It will act as a visually appealing case to hold and protect all of the components of this project. Pictures of the design of the box can be seen below
 
 ![](https://raw.githubusercontent.com/Rachel-Rohrer/BAE305-Project/master/Assembly%20of%20Magic%20Box%20parts.JPG)
-##### Image 1: Assembly of all the parts to make the Magic Box.
+*Image 1: Assembly of all the parts to make the Magic Box.*
 
 After the box has been printed, carefully glue the base and side pieces together.
 
@@ -38,7 +38,7 @@ Connecting the accelerometer to the breadboard involves several pins. First, con
 
 ### The Display Screen
 
-attach the display screen as seen in the schematic below.
+Attach the display screen as seen in the schematic below.
 
 ***insert schematic of display screen. add any info that you find pertinent to the assembly of the display screen***
 
@@ -47,7 +47,7 @@ attach the display screen as seen in the schematic below.
 As the button has to be on the outside of the case, it must be attached to the rest of the device via wires instead of being directly inserted onto the breadboard. It's recommended that tape or some other tool be used to secure the button to the wires.
 Using a wire with both a female and male end, connect one pin on the button to pin1 on the Arduino. Connect the other pin to the ground rail on the breadboard.
 
-##### Source:User/Osgeld. (2012, July 15). Arduino Forum. Topic: Push Button as On/Off Switch
+##### Source for code: User/Osgeld. (2012, July 15). Arduino Forum. Topic: Push Button as On/Off Switch
 
 ### The Code
 
@@ -256,7 +256,7 @@ Set the display screen and the button in their the frames and secure them. They 
 # Test Procedures
 
 To determine the threshold for the sensor, use the ```accelgyro.getMotion6``` Arduino function and serial print the values of ax, ay, az, and the magnitude while the the accelerometer is laying flat on the table. Observe the values and determine the value that makes the magnitude of the acceleration vector =1 and then multiple by 2. This will be the threshold for the accelerometer. 
- Then practice shaking the accelerometer to make sure that a message is displayed after shaking it to ensure the threshold is set at an appropriate value. The threshold may need to be adjusted slightly by changing the value that makes the magnitude=1. 
+Then practice shaking the accelerometer to make sure that a message is displayed after shaking it to ensure the threshold is set at an appropriate value. The threshold may need to be adjusted slightly by changing the value that makes the magnitude=1. 
 
 # Test Results
 
@@ -264,7 +264,7 @@ After experimentation, we found that the threshold value for this project is = 9
 
 # Discussion
 
-After testing the accelerometer, building the box, and assembling all of the components, you should be left with a Magic-8 Box that will sense when it is being __shook__ and in reaction, display a random response on the LED screen.
+After testing the accelerometer, building the box, and assembling all of the components, you should be left with a Magic-8 Box that will sense when it is being shook and in reaction, display a random response on the LED screen.
 
 The design being a box rather than a ball is efficient in both storage and manufacturing. A box is much easier to construct than a ball and the components fit inside nicely as all the components are roughly rectangular shaped. The easier manufacturing saves time and money and would allow the boxes to be produced at a faster rate. If the boxes were to be mass produced, they would pack much better than balls would during shipping. This would make them less expensive to transport as less space is being wasted.
 
