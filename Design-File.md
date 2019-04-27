@@ -67,7 +67,7 @@ Using a wire with both a female and male end, connect one pin on the button to p
 
 ### The Code
 
-Download libraries Arduino GFX Library, Arduino ST7735, I2Cdev, and MPU6050.
+Download libraries Arduino GFX Library, Adafruit_ZeroDMA, Arduino ST7735, I2Cdev, and MPU6050.
 Upload the following code onto the Arduino:
 ```
 // The base code for the accelerometer was writen by Jeff Rowberg, is part of the public domain, and can be found [here](https://github.com/jrowberg/i2cdevlib).
